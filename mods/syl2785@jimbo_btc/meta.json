@@ -1,0 +1,12 @@
+{
+  "title": "小丑比特币矿场 (Jimbo Bitcoin Mine)",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Content"],
+  "author": "syl2785",
+  "repo": "https://github.com/chrislemon85/jimbo_btc",
+  "downloadURL": "https://github.com/chrislemon85/jimbo_btc/releases/latest/download/jimbo_btc.zip",
+  "folderName": "jimbo_btc",
+  "version": "1.0.0",
+  "automatic-version-check": true
+}

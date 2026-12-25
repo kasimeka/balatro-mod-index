@@ -1,0 +1,12 @@
+{
+  "title": "小丑训练场 (Jimbo Training Ground)",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Quality of Life"],
+  "author": "syl2785",
+  "repo": "https://github.com/chrislemon85/jimbo_train",
+  "downloadURL": "https://github.com/chrislemon85/jimbo_train/releases/latest/download/jimbo_train.zip",
+  "folderName": "jimbo_train",
+  "version": "0.1.1",
+  "automatic-version-check": true
+}

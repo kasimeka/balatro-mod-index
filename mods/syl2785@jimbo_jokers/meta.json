@@ -1,0 +1,12 @@
+{
+  "title": "小丑镇 · 新小丑合集 (Jimbo Jokers Collection)",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Content", "Joker"],
+  "author": "syl2785",
+  "repo": "https://github.com/chrislemon85/jimbo_jokers",
+  "downloadURL": "https://github.com/chrislemon85/jimbo_jokers/releases/latest/download/jimbo_jokers.zip",
+  "folderName": "jimbo_jokers",
+  "version": "1.5.2",
+  "automatic-version-check": true
+}

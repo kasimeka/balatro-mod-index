@@ -1,0 +1,12 @@
+{
+  "title": "搜打撤：小丑镇行动 (Jimbo Raid)",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Content"],
+  "author": "syl2785",
+  "repo": "https://github.com/chrislemon85/jimbo_raid",
+  "downloadURL": "https://github.com/chrislemon85/jimbo_raid/releases/latest/download/jimbo_raid.zip",
+  "folderName": "jimbo_raid",
+  "version": "1.6.0",
+  "automatic-version-check": true
+}

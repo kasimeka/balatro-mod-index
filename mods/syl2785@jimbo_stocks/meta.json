@@ -1,0 +1,12 @@
+{
+  "title": "金宝证券交易所 (Jimbo Stock Exchange)",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": ["Content"],
+  "author": "syl2785",
+  "repo": "https://github.com/chrislemon85/jimbo_stocks",
+  "downloadURL": "https://github.com/chrislemon85/jimbo_stocks/releases/latest/download/jimbo_stocks.zip",
+  "folderName": "jimbo_stocks",
+  "version": "1.0.0",
+  "automatic-version-check": true
+}
